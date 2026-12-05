@@ -1,0 +1,6 @@
+{
+  "name": "NoirFolio",
+  "description": "Fast, dark-mode-only minimalist PDF reader with smooth vertical scrolling, pinch-to-zoom, and smart dark page inversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

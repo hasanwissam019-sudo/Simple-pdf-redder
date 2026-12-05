@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">NoirFolio</string>
+    <string name="library_title">NoirFolio</string>
+    <string name="library_subtitle">Quiet reading in obsidian dark</string>
+    <string name="action_open_pdf">Open PDF</string>
+    <string name="empty_title">No documents yet</string>
+    <string name="empty_subtitle">Choose a PDF from your device to read with smooth scrolling and night-friendly pages.</string>
+    <string name="recent_section_label">Recent</string>
+    <string name="page_progress_format">Page %1$d of %2$d</string>
+    <string name="page_count_format">%1$d pages</string>
+    <string name="reader_page_counter_format">%1$d / %2$d</string>
+    <string name="cd_close_reader">Close document</string>
+    <string name="cd_toggle_dark_pages">Toggle smart dark pages</string>
+    <string name="cd_remove_recent">Remove from recents</string>
+    <string name="cd_open_pdf">Open PDF document</string>
+    <string name="cd_document_icon">PDF document</string>
+    <string name="error_open_pdf_title">Unable to open document</string>
+    <string name="error_open_pdf_message">This PDF could not be opened. It may have been moved, deleted, or protected.</string>
+    <string name="error_action_dismiss">Dismiss</string>
+    <string name="error_action_remove">Remove</string>
+    <string name="loading_document">Opening document…</string>
+    <string name="rendering_page">Rendering…</string>
+</resources>
